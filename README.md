@@ -78,3 +78,20 @@ This application is an educational AI-based image classification prototype. Pred
 
 Mathishreevg
 
+
+## Application Screenshots
+
+### Home Page
+![Home Page](homepage.png)
+
+### Bacterial Leaf Blight Prediction
+![Bacterial Leaf Blight](<bacterial Blight disease prediction.png>)
+
+### Leaf Smut Prediction
+![Leaf Smut](<Leaf_smut prediction.png>)
+
+### Brown Spot Prediction
+![Brown Spot](<Brown spot prediction.png>)
+
+
+
